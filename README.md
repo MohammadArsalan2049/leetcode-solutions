@@ -11,7 +11,7 @@ Practice repo for learning DSA by solving problems together — not by watching 
 
 ## Order (from the DSA starter guide — 8 stages)
 - **Stage 1 — Hash Map:** Two Sum, Contains Duplicate, Valid Anagram, Group Anagrams, Top K Frequent Elements, Longest Consecutive Sequence — done
-- **Stage 2 — Two Pointers / Sliding Window:** Longest Substring Without Repeating Characters, Valid Palindrome, Two Sum II, Container With Most Water, 3Sum, Best Time to Buy and Sell Stock done; more to come
+- **Stage 2 — Two Pointers / Sliding Window:** Longest Substring Without Repeating Characters, Valid Palindrome, Two Sum II, Container With Most Water, 3Sum, Best Time to Buy and Sell Stock, 3Sum Closest done; more to come
 - **Stage 6 — Stack/Queue:** Valid Parentheses, Implement Queue using Stacks done; more to come
 - Also done along the way: Add Two Numbers (Linked List), Longest Palindromic Substring (Strings)
 - Later stages follow the guide: Binary Search, Trees/Graphs, Heap/Backtracking/DP.
@@ -39,3 +39,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Container With Most Water (Two Pointers) — solved 2026-11-28, accepted 65/65, 58 ms
 - [x] 3Sum (Two Pointers) — solved 2026-11-28, accepted 316/316, 650 ms
 - [x] Best Time to Buy and Sell Stock (Sliding Window) — solved 2026-11-28, accepted 213/213, 40 ms
+- [x] 3Sum Closest (Two Pointers) — solved 2026-11-29, accepted 110/110, 353 ms
