@@ -12,7 +12,7 @@ Practice repo for learning DSA by solving problems together — not by watching 
 ## Order (from the DSA starter guide — 8 stages)
 - **Stage 1 — Hash Map:** Two Sum, Contains Duplicate, Valid Anagram, Group Anagrams, Top K Frequent Elements, Longest Consecutive Sequence — done
 - **Stage 2 — Two Pointers / Sliding Window:** Longest Substring Without Repeating Characters, Valid Palindrome, Two Sum II, Container With Most Water, 3Sum, Best Time to Buy and Sell Stock, 3Sum Closest done; more to come
-- **Stage 6 — Stack/Queue:** Valid Parentheses, Implement Queue using Stacks, Daily Temperatures done; more to come
+- **Stage 6 — Stack/Queue:** Valid Parentheses, Implement Queue using Stacks, Daily Temperatures, Min Stack done; more to come
 - Also done along the way: Add Two Numbers (Linked List), Longest Palindromic Substring (Strings), Product of Array Except Self (Array), Maximum Subarray (Array)
 - Later stages follow the guide: Binary Search, Trees/Graphs, Heap/Backtracking/DP.
 
@@ -43,3 +43,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Product of Array Except Self (Array) — solved 2026-11-29, accepted 25/25, 18 ms
 - [x] Maximum Subarray (Array) — solved 2026-11-29, accepted 210/210, 38 ms
 - [x] Daily Temperatures (Stack) — solved 2026-12-01, accepted 48/48, 101 ms
+- [x] Min Stack (Stack) — solved 2026-12-01, accepted 46/46, 265 ms
