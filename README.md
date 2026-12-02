@@ -12,9 +12,10 @@ Practice repo for learning DSA by solving problems together — not by watching 
 ## Order (from the DSA starter guide — 8 stages)
 - **Stage 1 — Hash Map:** Two Sum, Contains Duplicate, Valid Anagram, Group Anagrams, Top K Frequent Elements, Longest Consecutive Sequence — done
 - **Stage 2 — Two Pointers / Sliding Window:** Longest Substring Without Repeating Characters, Valid Palindrome, Two Sum II, Container With Most Water, 3Sum, Best Time to Buy and Sell Stock, 3Sum Closest done; more to come
+- **Stage 3 — Binary Search:** Binary Search, Search Insert Position done; more to come
 - **Stage 6 — Stack/Queue:** Valid Parentheses, Implement Queue using Stacks, Daily Temperatures, Min Stack, Evaluate Reverse Polish Notation done; more to come
 - Also done along the way: Add Two Numbers (Linked List), Longest Palindromic Substring (Strings), Product of Array Except Self (Array), Maximum Subarray (Array)
-- Later stages follow the guide: Binary Search, Trees/Graphs, Heap/Backtracking/DP.
+- Later stages follow the guide: Trees/Graphs, Heap/Backtracking/DP.
 
 ## Layout
 Each problem lives in its own folder: `<topic>/<number>-<slug>/`
@@ -45,3 +46,5 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Daily Temperatures (Stack) — solved 2026-12-01, accepted 48/48, 101 ms
 - [x] Min Stack (Stack) — solved 2026-12-01, accepted 46/46, 265 ms
 - [x] Evaluate Reverse Polish Notation (Stack) — solved 2026-12-01, accepted 24/24, 2 ms
+- [x] Binary Search (Binary Search) — solved 2026-12-02, accepted 47/47, 0 ms
+- [x] Search Insert Position (Binary Search) — solved 2026-12-02, accepted 68/68, 0 ms
