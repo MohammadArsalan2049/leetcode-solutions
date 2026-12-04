@@ -12,7 +12,7 @@ Practice repo for learning DSA by solving problems together — not by watching 
 ## Order (from the DSA starter guide — 8 stages)
 - **Stage 1 — Hash Map:** Two Sum, Contains Duplicate, Valid Anagram, Group Anagrams, Top K Frequent Elements, Longest Consecutive Sequence — done
 - **Stage 2 — Two Pointers / Sliding Window:** Longest Substring Without Repeating Characters, Valid Palindrome, Two Sum II, Container With Most Water, 3Sum, Best Time to Buy and Sell Stock, 3Sum Closest done; more to come
-- **Stage 3 — Binary Search:** Binary Search, Search Insert Position, First Bad Version, Search a 2D Matrix, Find Minimum in Rotated Sorted Array, Search in Rotated Sorted Array, Find Peak Element, Find First and Last Position done; more to come
+- **Stage 3 — Binary Search:** Binary Search, Search Insert Position, First Bad Version, Search a 2D Matrix, Find Minimum in Rotated Sorted Array, Search in Rotated Sorted Array, Find Peak Element, Find First and Last Position, Koko Eating Bananas done; more to come
 - **Stage 6 — Stack/Queue:** Valid Parentheses, Implement Queue using Stacks, Daily Temperatures, Min Stack, Evaluate Reverse Polish Notation done; more to come
 - Also done along the way: Add Two Numbers (Linked List), Longest Palindromic Substring (Strings), Product of Array Except Self (Array), Maximum Subarray (Array)
 - Later stages follow the guide: Trees/Graphs, Heap/Backtracking/DP.
@@ -54,3 +54,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Search in Rotated Sorted Array (Binary Search) — solved 2026-12-03, accepted 198/198, 1 ms
 - [x] Find Peak Element (Binary Search) — solved 2026-12-04, accepted 79/79, 0 ms
 - [x] Find First and Last Position of Element in Sorted Array (Binary Search) — solved 2026-12-04, accepted 88/88, 0 ms
+- [x] Koko Eating Bananas (Binary Search) — solved 2026-12-04, accepted 130/130, 177 ms
