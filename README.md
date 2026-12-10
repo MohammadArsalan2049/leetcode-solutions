@@ -13,7 +13,7 @@ Practice repo for learning DSA by solving problems together — not by watching 
 - **Stage 1 — Hash Map:** Two Sum, Contains Duplicate, Valid Anagram, Group Anagrams, Top K Frequent Elements, Longest Consecutive Sequence — done
 - **Stage 2 — Two Pointers / Sliding Window:** Longest Substring Without Repeating Characters, Valid Palindrome, Two Sum II, Container With Most Water, 3Sum, Best Time to Buy and Sell Stock, 3Sum Closest done; more to come
 - **Stage 3 — Binary Search:** Binary Search, Search Insert Position, First Bad Version, Search a 2D Matrix, Find Minimum in Rotated Sorted Array, Search in Rotated Sorted Array, Find Peak Element, Find First and Last Position, Koko Eating Bananas, Capacity To Ship Packages Within D Days, Sqrt(x), Minimum Number of Days to Make m Bouquets, Find the Smallest Divisor Given a Threshold, Peak Index in a Mountain Array, Single Element in a Sorted Array, Guess Number Higher or Lower, Find Smallest Letter Greater Than Target, Valid Perfect Square, Search in Rotated Sorted Array II, Search a 2D Matrix II, Time Based Key-Value Store, Split Array Largest Sum, Median of Two Sorted Arrays done; more to come
-- **Stage 6 — Stack/Queue:** Valid Parentheses, Implement Queue using Stacks, Daily Temperatures, Min Stack, Evaluate Reverse Polish Notation done; more to come
+- **Stage 6 — Stack/Queue:** Valid Parentheses, Implement Queue using Stacks, Daily Temperatures, Min Stack, Evaluate Reverse Polish Notation, Car Fleet done; more to come
 - Also done along the way: Add Two Numbers (Linked List), Longest Palindromic Substring (Strings), Product of Array Except Self (Array), Maximum Subarray (Array)
 - Later stages follow the guide: Trees/Graphs, Heap/Backtracking/DP.
 
@@ -69,3 +69,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Time Based Key-Value Store (Binary Search) — solved 2026-12-08, accepted 56/56, 192 ms
 - [x] Split Array Largest Sum (Binary Search) — solved 2026-12-10, accepted 35/35, 4 ms
 - [x] Median of Two Sorted Arrays (Binary Search) — solved 2026-12-10, accepted 2099/2099, 3 ms
+- [x] Car Fleet (Stack) — solved 2026-12-10, accepted 50/50, 144 ms
