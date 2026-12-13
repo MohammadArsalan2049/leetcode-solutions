@@ -80,3 +80,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Intersection of Two Linked Lists (Linked List) — solved 2026-12-12, accepted 41/41, 108 ms
 - [x] Remove Duplicates from Sorted List (Linked List) — solved 2026-12-12, accepted 168/168, 0 ms
 - [x] Swap Nodes in Pairs (Linked List) — solved 2026-12-13, accepted 55/55, 0 ms
+- [x] Rotate List (Linked List) — solved 2026-12-13, accepted 232/232, 0 ms
