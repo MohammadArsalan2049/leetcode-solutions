@@ -84,3 +84,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Reorder List (Linked List) — solved 2026-12-13, accepted 12/12, 2 ms
 - [x] Reverse Linked List II (Linked List) — solved 2026-12-13, accepted 44/44, 0 ms
 - [x] Copy List with Random Pointer (Linked List) — solved 2026-12-14, accepted 19/19, 55 ms
+- [x] Sort List (Linked List) — solved 2026-12-14, accepted 30/30, 176 ms
