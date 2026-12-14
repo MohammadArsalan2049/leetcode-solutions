@@ -86,3 +86,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Copy List with Random Pointer (Linked List) — solved 2026-12-14, accepted 19/19, 55 ms
 - [x] Sort List (Linked List) — solved 2026-12-14, accepted 30/30, 176 ms
 - [x] LRU Cache (Linked List) — solved 2026-12-14, accepted 23/23, 41 ms
+- [x] Reverse Nodes in k-Group (Linked List) — solved 2026-12-14, accepted 62/62, 0 ms
