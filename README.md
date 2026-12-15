@@ -87,3 +87,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Sort List (Linked List) — solved 2026-12-14, accepted 30/30, 176 ms
 - [x] LRU Cache (Linked List) — solved 2026-12-14, accepted 23/23, 41 ms
 - [x] Reverse Nodes in k-Group (Linked List) — solved 2026-12-14, accepted 62/62, 0 ms
+- [x] Invert Binary Tree (Trees) — solved 2026-12-15, accepted 77/77, 0 ms
