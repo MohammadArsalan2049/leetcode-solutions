@@ -91,3 +91,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Maximum Depth of Binary Tree (Trees) — solved 2026-12-15, accepted 40/40, 3 ms
 - [x] Diameter of Binary Tree (Trees) — solved 2026-12-15, accepted 106/106, 5 ms
 - [x] Balanced Binary Tree (Trees) — solved 2026-12-15, accepted 228/228, 4 ms
+- [x] Same Tree (Trees) — solved 2026-12-16, accepted 68/68, 0 ms
