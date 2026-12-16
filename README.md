@@ -93,3 +93,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Balanced Binary Tree (Trees) — solved 2026-12-15, accepted 228/228, 4 ms
 - [x] Same Tree (Trees) — solved 2026-12-16, accepted 68/68, 0 ms
 - [x] Subtree of Another Tree (Trees) — solved 2026-12-16, accepted 185/185, 73 ms
+- [x] Lowest Common Ancestor of a Binary Search Tree (Trees) — solved 2026-12-16, accepted 31/31, 71 ms
