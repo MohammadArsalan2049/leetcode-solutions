@@ -1,0 +1,1 @@
+I used BFS with a queue and froze the queue size at the start of each round, so everything I popped in that round belonged to the same level. Children went into the queue for the next level. Accepted 35/35, 1 ms.

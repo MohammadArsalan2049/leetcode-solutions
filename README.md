@@ -94,3 +94,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Same Tree (Trees) — solved 2026-12-16, accepted 68/68, 0 ms
 - [x] Subtree of Another Tree (Trees) — solved 2026-12-16, accepted 185/185, 73 ms
 - [x] Lowest Common Ancestor of a Binary Search Tree (Trees) — solved 2026-12-16, accepted 31/31, 71 ms
+- [x] Binary Tree Level Order Traversal (Trees) — solved 2026-12-16, accepted 35/35, 1 ms
