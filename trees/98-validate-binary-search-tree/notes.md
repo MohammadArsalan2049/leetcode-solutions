@@ -1,0 +1,1 @@
+I passed down a low/high bound for each node instead of only comparing with its children, because a deep node can break an ancestor's rule. Going left tightens the high bound, going right tightens the low bound. Accepted 87/87, 1 ms.
