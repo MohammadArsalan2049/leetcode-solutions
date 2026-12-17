@@ -96,3 +96,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Lowest Common Ancestor of a Binary Search Tree (Trees) — solved 2026-12-16, accepted 31/31, 71 ms
 - [x] Binary Tree Level Order Traversal (Trees) — solved 2026-12-16, accepted 35/35, 1 ms
 - [x] Validate Binary Search Tree (Trees) — solved 2026-12-17, accepted 87/87, 1 ms
+- [x] Kth Smallest Element in a BST (Trees) — solved 2026-12-17, accepted 94/94, 0 ms

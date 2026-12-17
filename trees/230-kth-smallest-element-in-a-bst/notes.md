@@ -1,0 +1,1 @@
+I did an iterative inorder traversal with a stack, since inorder on a BST gives sorted values. I counted down k on each pop and returned as soon as it hit zero, so I don't traverse the whole tree. Accepted 94/94, 0 ms.
