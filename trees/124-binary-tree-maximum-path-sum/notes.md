@@ -1,0 +1,1 @@
+I did a DFS that returns the best single-branch gain upward, clipping negative branches to zero. At each node I also tried the path through both children to update my overall best. Accepted 97/97, 10 ms.

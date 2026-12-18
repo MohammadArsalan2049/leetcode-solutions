@@ -99,3 +99,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Kth Smallest Element in a BST (Trees) — solved 2026-12-17, accepted 94/94, 0 ms
 - [x] Binary Tree Right Side View (Trees) — solved 2026-12-17, accepted 217/217, 0 ms
 - [x] Construct Binary Tree from Preorder and Inorder Traversal (Trees) — solved 2026-12-18, accepted 203/203, 1 ms
+- [x] Binary Tree Maximum Path Sum (Trees) — solved 2026-12-18, accepted 97/97, 10 ms
