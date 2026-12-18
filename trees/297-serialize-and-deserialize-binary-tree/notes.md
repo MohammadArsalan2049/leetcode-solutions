@@ -1,0 +1,1 @@
+I serialized with a preorder DFS, writing # for nulls so the structure is unambiguous. Deserializing just walks the same preorder sequence with an iterator and rebuilds node by node. Accepted 53/53, 86 ms.
