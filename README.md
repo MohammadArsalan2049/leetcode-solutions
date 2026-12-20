@@ -103,3 +103,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Serialize and Deserialize Binary Tree (Trees) — solved 2026-12-18, accepted 53/53, 86 ms
 - [x] Count Good Nodes in Binary Tree (Trees) — solved 2026-12-18, accepted 63/63, 130 ms
 - [x] Path Sum (Trees) — solved 2026-12-19, accepted 118/118, 1 ms
+- [x] Minimum Depth of Binary Tree (Trees) — solved 2026-12-20, accepted 53/53, 62 ms
