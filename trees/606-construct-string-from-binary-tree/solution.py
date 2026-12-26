@@ -1,0 +1,9 @@
+class Solution:
+    def tree2str(self, root):
+        if not root: return ""
+        s = str(root.val)
+        if root.left or root.right:
+            s += f"({self.tree2str(root.left)})"
+        if root.right:
+            s += f"({self.tree2str(root.right)})"
+        return s
