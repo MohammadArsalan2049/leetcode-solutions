@@ -107,3 +107,4 @@ Each problem lives in its own folder: `<topic>/<number>-<slug>/`
 - [x] Binary Tree Paths (Trees) — solved 2026-12-20, accepted 209/209, 0 ms
 - [x] Merge Two Binary Trees (Trees) — solved 2026-12-20, accepted 182/182, 1 ms
 - [x] Two Sum IV - Input is a BST (Trees) — solved 2026-12-27, accepted 423/423, 5 ms
+- [x] Univalued Binary Tree (Trees) — solved 2026-12-27, accepted 72/72, 0 ms
